@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BeaWeather Pre-Order</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(180deg, #0a3d62, #1e90ff);
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      padding: 60px 20px;
+    }
+    h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .logo {
+      width: 120px;
+      height: 120px;
+      background: #f1c40f; /* Sun yellow */
+      border-radius: 50%;
+      display: inline-block;
+      margin-bottom: 20px;
+      box-shadow: 0 0 20px rgba(241,196,15,0.7);
+    }
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #3498db;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 20px;
+      transition: background 0.3s ease;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #2980b9;
+    }
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      font-size: 14px;
+      background: rgba(0,0,0,0.2);
+    }
+    /* Popup styling */
+    #popup {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+    }
+    #popupContent {
+      background: #ffffff;
+      color: #2c3e50;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      width: 300px;
+    }
+    #popupContent h2 {
+      margin-bottom: 20px;
+    }
+    #closeBtn {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #3498db;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #closeBtn:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo"></div>
+    <h1>🌦 BeaWeather is Coming!</h1>
+    <p>Launching on <strong>3 April 2026</strong></p>
+    <button class="btn" onclick="showPopup()">Pre-Order Now</button>
+  </header>
+
+  <!-- Popup -->
+  <div id="popup">
+    <div id="popupContent">
+      <h2>✅ Pre-Order Successful!</h2>
+      <p>You have successfully pre-added BeaWeather.<br>We’ll notify you on launch day!</p>
+      <button id="closeBtn" onclick="closePopup()">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    © Uzukhanye Mlonyeni 2026
+  </footer>
+
+  <script>
+    function showPopup() {
+      document.getElementById("popup").style.display = "flex";
+    }
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+  </script>
+</body>
+</html>
